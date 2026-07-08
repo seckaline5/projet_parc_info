@@ -1,0 +1,12 @@
+2026-07-08 00:00:20,033 - INFO - Équipement Routeur-Principal rattaché au site : Campus Dakar VDN
+2026-07-08 00:00:20,035 - INFO - Équipement Switch-Etage1 rattaché au site : Campus Dakar VDN
+2026-07-08 00:00:20,036 - INFO - Équipement Firewall-DMZ rattaché au site : Campus Dakar VDN
+2026-07-08 00:00:20,036 - WARNING - Incident déclaré sur Switch-Etage1 (192.168.1.2) : Coupure de liaison sur le port uplink 24
+2026-07-08 00:00:20,107 - INFO - Sauvegarde JSON réussie dans : data/etat_parc.json
+2026-07-08 00:02:58,258 - INFO - Équipement Routeur-Principal rattaché au site : Campus Dakar VDN
+2026-07-08 00:02:58,259 - INFO - Équipement Switch-Etage1 rattaché au site : Campus Dakar VDN
+2026-07-08 00:02:58,259 - INFO - Équipement Firewall-DMZ rattaché au site : Campus Dakar VDN
+2026-07-08 00:02:58,259 - WARNING - Incident déclaré sur Switch-Etage1 (192.168.1.2) : Coupure de liaison sur le port uplink 24
+2026-07-08 00:02:58,302 - ERROR - Erreur d'accès bloquée : Opération refusée : L'équipement 'Switch-Etage1' est hors-ligne !
+2026-07-08 00:02:58,325 - INFO - Sauvegarde JSON réussie dans : data/etat_parc.json
+2026-07-08 00:02:58,328 - INFO - Export CSV accompli avec succès : data/incidents_export.csv
